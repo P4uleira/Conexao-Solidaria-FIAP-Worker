@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ConexaoSolidaria.Contracts/ConexaoSolidaria.Contracts.csproj" />
+    <Project Path="src/ConexaoSolidaria.Worker/ConexaoSolidaria.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ConexaoSolidaria.Worker.Tests/ConexaoSolidaria.Worker.Tests.csproj" />
+  </Folder>
+</Solution>
